@@ -29,8 +29,6 @@ export default function Page() {
       "Wouldn't you reconsider?",
       "Is that your final answer?",
       "You're breaking my heart ;(",
-      "Is that your final answer?",
-      "You're breaking my heart ;(",
       "Plsss? :( You're breaking my heart",
     ];
 
@@ -42,8 +40,8 @@ export default function Page() {
       {yesPressed ? (
         <>
           <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
-          <div className="text-4xl md:text-6xl font-bold my-4">
-            Ok Yayyyyy!!!
+          <div className="text-4xl md:text-6xl font-bold my-4 text-center">
+            Ok Yayyyyy!!! See you soon!
           </div>
         </>
       ) : (
@@ -61,7 +59,7 @@ export default function Page() {
             src="https://gifdb.com/images/high/cute-love-bear-roses-ou7zho5oosxnpo6k.webp"
           />
           <h1 className="text-4xl md:text-6xl my-4 text-center">
-            Will you be my Valentine?
+            Miss Nimanpreet Kaur Gill, Will you be my Valentine?
           </h1>
           <div className="flex flex-wrap justify-center gap-2 items-center">
             <button
@@ -80,22 +78,6 @@ export default function Page() {
           </div>
         </>
       )}
-      <Footer />
     </div>
   );
 }
-
-const Footer = () => {
-  return (
-    <a
-      className="fixed bottom-2 right-2 backdrop-blur-md opacity-80 hover:opacity-95 border p-1 rounded border-rose-300"
-      href="https://github.com/Xeven777/valentine"
-      target="__blank"
-    >
-      Made with{" "}
-      <span role="img" aria-label="heart">
-        ❤️
-      </span>
-    </a>
-  );
-};
